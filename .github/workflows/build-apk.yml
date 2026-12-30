@@ -3,7 +3,7 @@ name: Build FaceAttend APK
 on: [push, workflow_dispatch]
 
 jobs:
-build-apk:
+  build-apk:
 runs-on: ubuntu-latest
 
 steps:
